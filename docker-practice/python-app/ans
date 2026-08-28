@@ -1,0 +1,4 @@
+- i choose python python:3.12-slim because he is lighter 
+- the final size was 197 mb 
+- expose is making the container listen to specfic port , it only a metadata or Documentation
+- the differnet the cmd can take overriding and ENTRYPOINT are not , and based on the sitaution i will use it 

@@ -1,0 +1,6 @@
+1 - package.json is take more time more than other instraction so we copy before the rest of code to cash it 
+2 - multi-stage is using two from one that have big packeges and take much resource and after the installation
+we only take the necessary or the installation package and use it in another stage and it solve the probkem of
+big package 
+3 - that enforces the principle of least privilege
+4 -i upload image that have the size  
