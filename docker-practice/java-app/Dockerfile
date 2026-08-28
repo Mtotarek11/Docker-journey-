@@ -1,0 +1,11 @@
+FROM eclipse-temurin:21-jdk AS build 
+WORKDIR /app 
+COPY Main.java . 
+RUN javac Main.java
+
+FROM eclipse-temurin:21-jre
+WORKDIR /app 
+COPY --from=build /app/Main.class . 
+ENV PORT=80
+EXPOSE ${PORT}
+CMD ["java","Main"]

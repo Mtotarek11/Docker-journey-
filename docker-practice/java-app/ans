@@ -1,0 +1,6 @@
+JDK : is used for development use like make program it have a complier and you can build java application 
+JRE : it is only need to run already compiled java application it not for development way 
+2 - i upload image 
+3 - it will be not be included for the the final image , it only stored in cash allow docker resue it 
+4 - it is overhead i dont want to build a java application i want to run it and that also make the surface smaller if i don user javac 
+

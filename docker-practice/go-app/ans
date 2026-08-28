@@ -1,0 +1,4 @@
+1 is empty docker image it work for go beacuse it compiled langauage and not work for python and java beacause
+that langauage are interperter lang 
+2 - i just upload screenshot 
+3 - it force the go to not look for extrnal libraries and and use pure code go 
